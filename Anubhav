@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sukul Website</title>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+<h1 align="center">Welcome to My Website</h1>
+<hr>
+</header>
+
+<!-- NAVIGATION -->
+<nav align="center">
+<a href="#">Home</a> |
+<a href="#">About</a> |
+<a href="#">Contact</a>
+</nav>
+
+<hr>
+
+<!-- ABOUT SECTION -->
+<section>
+<h2>About Me</h2>
+<p>Hello! My name is <b>Sukul</b>.</p>
+<p>I am learning <i>HTML</i> in Class 10.</p>
+<p>Water formula is H<sub>2</sub>O</p>
+<p>10<sup>2</sup> = 100</p>
+</section>
+
+<hr>
+
+<!-- IMAGE SECTION -->
+<section>
+<h2>My Image</h2>
+<img src="image.jpg" alt="My Image" width="200">
+</section>
+
+<hr>
+
+<!-- LIST SECTION -->
+<section>
+<h2>My Subjects</h2>
+
+<h3>Ordered List</h3>
+<ol type="A">
+<li>Computer</li>
+<li>Science</li>
+<li>Maths</li>
+</ol>
+
+<h3>Unordered List</h3>
+<ul type="square">
+<li>Cricket</li>
+<li>Music</li>
+</ul>
+
+</section>
+
+<hr>
+
+<!-- TABLE SECTION -->
+<section>
+<h2>My Marks</h2>
+
+<table border="1" cellpadding="8">
+<tr>
+<th>Subject</th>
+<th>Marks</th>
+</tr>
+
+<tr>
+<td>Maths</td>
+<td>95</td>
+</tr>
+
+<tr>
+<td>Science</td>
+<td>90</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">Excellent Performance</td>
+</tr>
+
+</table>
+
+</section>
+
+<hr>
+
+<!-- FORM SECTION -->
+<section>
+<h2>Contact Me</h2>
+
+<form action="submit.html" method="post">
+
+Name:
+<input type="text" name="username" required>
+<br><br>
+
+Password:
+<input type="password">
+<br><br>
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<br><br>
+
+Hobbies:
+<input type="checkbox"> Cricket
+<input type="checkbox"> Music
+<br><br>
+
+Email:
+<input type="email">
+<br><br>
+
+Course:
+<select>
+<option>HTML</option>
+<option>CSS</option>
+</select>
+<br><br>
+
+<textarea rows="4" cols="30" placeholder="Enter feedback"></textarea>
+<br><br>
+
+<input type="submit">
+<input type="reset">
+
+</form>
+
+</section>
+
+<hr>
+
+<!-- FOOTER -->
+<footer align="center">
+<p>&copy; 2026 Sukul Website</p>
+</footer>
+
+</body>
+</html>
